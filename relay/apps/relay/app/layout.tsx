@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { StoreProvider } from "@/lib/store";
 
 export const metadata: Metadata = {
   title: "Relay",
@@ -20,7 +21,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body className="min-h-dvh bg-inverse antialiased">
         {/* The app is designed for phones; on wider screens it sits in a phone-width column. */}
-        <div className="mx-auto min-h-dvh w-full max-w-[430px] bg-canvas">{children}</div>
+        <div className="mx-auto min-h-dvh w-full max-w-[430px] bg-canvas">
+          <StoreProvider>{children}</StoreProvider>
+        </div>
       </body>
     </html>
   );
