@@ -1,0 +1,100 @@
+/*
+  Relay design tokens.
+  These mirror the "Relay" colour variables and text styles in the Figma file,
+  so a change here should be matched there (and the other way round).
+*/
+
+@import "@fontsource/outfit/600.css";
+@import "@fontsource/outfit/700.css";
+@import "@fontsource/outfit/800.css";
+@import "@fontsource/noto-sans/400.css";
+@import "@fontsource/noto-sans/500.css";
+@import "@fontsource/noto-sans/600.css";
+
+@theme {
+  /* Colours (Figma: Relay / color/...) */
+  --color-canvas: #eee9df;
+  --color-surface: #f8f5ef;
+  --color-inverse: #1b2632;
+  --color-inverse-raised: #2c3b4d;
+  --color-primary: #a35139;
+  --color-primary-pressed: #813f2c;
+  --color-primary-tint: #f1ded6;
+  --color-accent: #ffb162;
+  --color-ink: #1b2632;
+  --color-ink-muted: #5b6573;
+  --color-link: #813f2c;
+  --color-on-inverse: #eee9df;
+  --color-on-inverse-muted: #c9c1b1;
+  --color-border-subtle: #c9c1b1;
+  --color-border-field: #857d70;
+
+  /* Fonts: Outfit for headings and buttons, Noto Sans for body text */
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Noto Sans", system-ui, sans-serif;
+}
+
+/* Text styles (Figma: Relay / Display, Title, ...) */
+@utility text-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 38px;
+}
+@utility text-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 30px;
+}
+@utility text-heading {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+}
+@utility text-button {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 22px;
+}
+@utility text-body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+@utility text-body-strong {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+}
+@utility text-label {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+}
+@utility text-caption {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 18px;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background: var(--color-canvas);
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}

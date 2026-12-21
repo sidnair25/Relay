@@ -1,0 +1,19 @@
+import type { MetadataRoute } from "next";
+
+// Lets people add the app to their phone's home screen like a normal app.
+export default function manifest(): MetadataRoute.Manifest {
+  return {
+    name: "Relay",
+    short_name: "Relay",
+    description: "Roadside help, wherever you stop.",
+    start_url: "/",
+    display: "standalone",
+    orientation: "portrait",
+    background_color: "#1B2632",
+    theme_color: "#1B2632",
+    icons: [
+      { src: "/icon/192", sizes: "192x192", type: "image/png" },
+      { src: "/icon/512", sizes: "512x512", type: "image/png" },
+    ],
+  };
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@relay/ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared Relay design system: colours, fonts, logo and core components used by both apps.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./theme.css": "./src/theme.css"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans": "^5.2.0",
+    "@fontsource/outfit": "^5.2.0"
+  },
+  "peerDependencies": {
+    "react": ">=19"
+  }
+}

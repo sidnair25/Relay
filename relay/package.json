@@ -1,0 +1,17 @@
+{
+  "name": "relay",
+  "private": true,
+  "description": "Relay roadside assistance: the Relay app for drivers and the Relay Partner app for mechanics and workshops.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:relay": "npm run dev -w apps/relay",
+    "dev:partner": "npm run dev -w apps/partner",
+    "build": "npm run build -w apps/relay && npm run build -w apps/partner"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
