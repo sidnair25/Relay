@@ -5,6 +5,14 @@ export const metadata: Metadata = {
   title: "Relay Partner",
   description: "Drivers need help. You fix it.",
   applicationName: "Relay Partner",
+  // Browser tab icons: one for light browser themes, one for dark.
+  icons: {
+    icon: [
+      { url: "/favicon-light.png", type: "image/png", media: "(prefers-color-scheme: light)" },
+      { url: "/favicon-dark.png", type: "image/png", media: "(prefers-color-scheme: dark)" },
+    ],
+    apple: [{ url: "/app-icon/180", sizes: "180x180", type: "image/png" }],
+  },
   appleWebApp: { capable: true, title: "Relay Partner", statusBarStyle: "black-translucent" },
 };
 

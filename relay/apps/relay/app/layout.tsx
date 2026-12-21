@@ -6,6 +6,14 @@ export const metadata: Metadata = {
   title: "Relay",
   description: "Roadside help, wherever you stop.",
   applicationName: "Relay",
+  // Browser tab icons: one for light browser themes, one for dark.
+  icons: {
+    icon: [
+      { url: "/favicon-light.png", type: "image/png", media: "(prefers-color-scheme: light)" },
+      { url: "/favicon-dark.png", type: "image/png", media: "(prefers-color-scheme: dark)" },
+    ],
+    apple: [{ url: "/app-icon/180", sizes: "180x180", type: "image/png" }],
+  },
   appleWebApp: { capable: true, title: "Relay", statusBarStyle: "black-translucent" },
 };
 
